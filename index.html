@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tanish's Interactive Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>📱 Interactive Dashboard</h1>
+    <p>Responsive layout, JavaScript carousel, and live API integration</p>
+  </header>
+
+  <main>
+    <section class="carousel-section">
+      <h2>🌄 Image Carousel</h2>
+      <div class="carousel">
+        <button onclick="prevImage()">←</button>
+        <img id="carouselImage" src="https://source.unsplash.com/800x400/?nature,1" alt="carousel">
+        <button onclick="nextImage()">→</button>
+      </div>
+    </section>
+
+    <section class="api-section">
+      <h2>😂 Random Joke Generator</h2>
+      <button onclick="getJoke()">Tell me a joke!</button>
+      <p id="jokeDisplay">Click the button to laugh!</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Tanish 💻 | Internship Task3</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
